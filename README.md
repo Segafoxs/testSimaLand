@@ -33,6 +33,8 @@
 
 ## Задание №4 Написание сценария для автотеста на Playwright
 
+Необходимо сделать fork данного репозитория. Дальше вносить изменения в своей копии репозитория. Для review выполненного задания добавить в участников проекта (`.../test-task-for-qa-engineer/-/project_members`) Артёма Кравца (логин в гитлабе `Kravetstema`) с правами `reporter`
+
 Ссылка на документацию Playwright есть в разделе "Полезные ссылки".
 
 **Шаги автотеста:**
@@ -43,6 +45,4 @@
 - Нажать кнопку "Войти"
 - Проверить, что авторизация прошла успешно
 
-Разместить код на [GitHub](https://github.com/)
-
-Пример [кода](https://github.com/Kravetstema/test-task-for-qa-engineer/blob/main/src/tests/example.test.ts)
+Пример [кода](https://gitlab.com/Kravetstema/test-task-for-qa-engineer/blob/main/src/tests/example.test.ts)
