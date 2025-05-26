@@ -23,12 +23,12 @@
 
 ## Задание №2 Создание тест-кейсов.
 
-1. Зайти на страницу [rabota.sima-land.ru/QAtest](https://rabota.sima-land.ru/QAtest);
+1. Зайти на страницу [rabota.sima-land.ru/qa-test](https://rabota.sima-land.ru/qa-test);
 2. Написать 10 тест-кейсов с позитивными и 10 тест-кейсов с негативными сценариями работы функционала страницы;
 
 ## Задание №3 Bug-report.
 
-Сравнить страницу [rabota.sima-land.ru/QAtest](https://rabota.sima-land.ru/QAtest) с [макетом](https://www.figma.com/file/njSHQX3lBiEXvTVLQTssah/%D0%A2%D0%B5%D1%81%D1%82%D0%BE%D0%B2%D0%BE%D0%B5-%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-QA?node-id=79%3A3879).
+Сравнить страницу [rabota.sima-land.ru/qa-test](https://rabota.sima-land.ru/qa-test) с [макетом](https://www.figma.com/file/njSHQX3lBiEXvTVLQTssah/%D0%A2%D0%B5%D1%81%D1%82%D0%BE%D0%B2%D0%BE%D0%B5-%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-QA?node-id=79%3A3879).
 Написать bug-reports в свободной форме на баги, которые удастся найти на странице.  
 
 ## Задание №4 Написание сценария для автотеста на Playwright
