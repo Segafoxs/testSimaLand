@@ -10,6 +10,6 @@ test("Авторизация на сайте", async ({ page, baseURL }) => {
   expect(page.url()).toBe("https://www.sima-land.ru/");
   await page.locator('//span[contains(text(), \'Войти\')]').click();
   await page.getByPlaceholder('Email или телефон').fill(login)
-  await page.getByPlaceholder('Пароль').fill(password)
+  await page.getByPlaceholder('Пароль').fill(password) 
   await page.locator('//button[contains(text(), \'Войти\')]').click();
 });
